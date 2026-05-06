@@ -90,7 +90,7 @@ export const metadata = {
   title: "Finexis",
   description: "One stop Finance Platform",
   icons: {
-    icon: "/logo1.png",
+    icon: "/logofevi.png",
   },
 };
 
