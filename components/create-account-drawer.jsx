@@ -280,11 +280,6 @@ export function CreateAccountDrawer({ children }) {
               <Input
                 id="name"
                 placeholder="e.g., Main Checking"
-                autoComplete="off"
-                autoCorrect="off"
-                autoCapitalize="words"
-                spellCheck={false}
-                className="w-full"
                 {...register("name")}
               />
               {errors.name && (
@@ -328,8 +323,6 @@ export function CreateAccountDrawer({ children }) {
                 type="number"
                 step="0.01"
                 placeholder="0.00"
-                inputMode="decimal"
-                className="w-full"
                 {...register("balance")}
               />
               {errors.balance && (
@@ -358,12 +351,7 @@ export function CreateAccountDrawer({ children }) {
 
             <div className="flex gap-4 pt-4">
               <DrawerClose asChild>
-                <Button
-                  type="button"
-                  variant="outline"
-                  className="flex-1"
-                  onClick={() => setOpen(false)}
-                >
+                <Button type="button" variant="outline" className="flex-1">
                   Cancel
                 </Button>
               </DrawerClose>
