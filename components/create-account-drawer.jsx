@@ -262,9 +262,13 @@ export function CreateAccountDrawer({ children }) {
   }, [error]);
 
   return (
-    <Drawer open={open} onOpenChange={setOpen}>
+    <Drawer open={open} onOpenChange={setOpen} dismissible={false}>
       <DrawerTrigger asChild>{children}</DrawerTrigger>
-      <DrawerContent className="px-0">
+      <DrawerContent
+        className="px-0"
+        onInteractOutside={(e) => e.preventDefault()}
+        onPointerDownOutside={(e) => e.preventDefault()}
+      >
         <DrawerHeader>
           <DrawerTitle>Create New Account</DrawerTitle>
         </DrawerHeader>
@@ -358,7 +362,12 @@ export function CreateAccountDrawer({ children }) {
 
             <div className="flex gap-4 pt-4">
               <DrawerClose asChild>
-                <Button type="button" variant="outline" className="flex-1">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="flex-1"
+                  onClick={() => setOpen(false)}
+                >
                   Cancel
                 </Button>
               </DrawerClose>
