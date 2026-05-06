@@ -89,6 +89,9 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata = {
   title: "Finexis",
   description: "One stop Finance Platform",
+  icons: {
+    icon: "/logo1.png",
+  },
 };
 
 export default async function RootLayout({ children }) {
