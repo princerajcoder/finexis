@@ -55,7 +55,7 @@ const HeroSection = () => {
         </Link>
 
         <Link
-          href="https://youtu.be/egS6fnZAdzk?si=nn079_uOO8XiqWc6"
+          href="https://youtu.be/ljkMXp8-w7Q?si=zz-N9I1Nl6Om_afz"
           target="_blank"
           className="px-8 py-3 border rounded-md hover:bg-gray-100 transition"
         >
