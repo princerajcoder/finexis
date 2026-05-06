@@ -268,7 +268,10 @@ export function CreateAccountDrawer({ children }) {
         <DrawerHeader>
           <DrawerTitle>Create New Account</DrawerTitle>
         </DrawerHeader>
-        <div className="px-4 pb-4">
+        <div
+          className="px-4 pb-4"
+          onTouchStart={(e) => e.stopPropagation()}
+        >
           <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
             <div className="space-y-2">
               <label
