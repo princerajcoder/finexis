@@ -339,7 +339,6 @@
 //   );
 // }
 
-
 "use client";
 
 import { Suspense, useEffect } from "react";
@@ -522,16 +521,17 @@ function AddTransactionFormInner({
                   {account.name} (${parseFloat(account.balance).toFixed(2)})
                 </SelectItem>
               ))}
-            </SelectContent>
-          </Select>
+        
           <CreateAccountDrawer>
             <Button
               variant="ghost"
-              className="flex w-full items-center justify-start gap-2 px-2 text-sm border rounded-md"
+              className="flex w-full items-center justify-start gap-2 px-2 text-sm font-bold border rounded-md mt-1"
             >
               + Create New Account
             </Button>
           </CreateAccountDrawer>
+           </SelectContent>
+          </Select>
           {errors.accountId && (
             <p className="text-sm text-destructive">{errors.accountId.message}</p>
           )}
@@ -642,14 +642,14 @@ function AddTransactionFormInner({
         <Button
           type="button"
           variant="outline"
-          className="w-full flex-1"
+          className="w-full flex-1 h-14 text-lg font-semibold"
           onClick={() => router.back()}
         >
           Cancel
         </Button>
         <Button
           type="submit"
-          className="w-full flex-1"
+          className="w-full flex-1 h-14 text-lg font-semibold"
           disabled={transactionLoading}
         >
           {transactionLoading ? (
