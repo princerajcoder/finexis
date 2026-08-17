@@ -67,19 +67,27 @@ Next.js Application
 
 ### Dashboard
 
-Add your dashboard screenshot here.
+<img width="1914" height="874" alt="image" src="https://github.com/user-attachments/assets/e6d4d14f-1c8e-4f8a-a467-c5af23eb47cc" />
+
+<img width="1895" height="873" alt="image" src="https://github.com/user-attachments/assets/2b6b5279-e18d-4ffd-962e-579f7709e2de" />
 
 ### AI Receipt Scanner
 
-Add your receipt scanner screenshot here.
+<img width="1895" height="872" alt="image" src="https://github.com/user-attachments/assets/c0c53925-6649-4c8c-bd5a-e51f743db2e3" />
+
 
 ### Analytics
 
-Add your analytics screenshot here.
+<img width="1892" height="868" alt="image" src="https://github.com/user-attachments/assets/d87508ad-013b-4e80-a8de-7a5b143f73d3" />
+<img width="1894" height="873" alt="image" src="https://github.com/user-attachments/assets/8c34f74b-0812-4dc5-9e95-24b1a85a08e9" />
+
 
 ### AI Budgeting Insights
+<img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/3701ec49-3f6a-4cf1-98d0-83cc2f972fcc" />
+<img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/a700038e-3e7b-4e1f-b0e6-bfe3554a5955" />
 
-Add your AI insights screenshot here.
+
+
 
 ## 🚀 Getting Started
 
